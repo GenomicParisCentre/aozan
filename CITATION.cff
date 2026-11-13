@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use Aozan, please cite it using the preferred citation below."
+title: "Aozan"
+type: software
+abstract: >-
+  Aozan is an automated post-sequencing data-processing pipeline. It
+  automatically handles raw data transfer, demultiplexing, conversion to
+  FASTQ and quality control once an Illumina sequencer run has finished,
+  and reports run statistics through automatic emails and HTML reports.
+authors:
+  - given-names: Sandrine
+    family-names: Perrin
+    affiliation: "École normale supérieure, IBENS, GenomiqueENS"
+  - given-names: Cyril
+    family-names: Firmo
+    affiliation: "École normale supérieure, IBENS, GenomiqueENS"
+  - given-names: Sophie
+    family-names: Lemoine
+    affiliation: "École normale supérieure, IBENS, GenomiqueENS"
+  - given-names: Stéphane
+    family-names: Le Crom
+    affiliation: "École normale supérieure, IBENS, GenomiqueENS"
+  - given-names: Laurent
+    family-names: Jourdren
+    affiliation: "École normale supérieure, IBENS, GenomiqueENS"
+    orcid: "https://orcid.org/0000-0003-4253-1048"
+version: "3.2.1"
+date-released: "2026-10-05"
+repository-code: "https://github.com/GenomiqueENS/aozan"
+url: "http://outils.genomique.biologie.ens.fr/aozan/"
+license:
+  - GPL-3.0-or-later
+  - CECILL-2.0
+keywords:
+  - bioinformatics
+  - high-throughput sequencing
+  - Illumina
+  - demultiplexing
+  - quality control
+  - FASTQ
+  - sequencing facility
+preferred-citation:
+  type: article
+  title: "Aozan: an automated post-sequencing data-processing pipeline"
+  authors:
+    - given-names: Sandrine
+      family-names: Perrin
+    - given-names: Cyril
+      family-names: Firmo
+    - given-names: Sophie
+      family-names: Lemoine
+    - given-names: Stéphane
+      family-names: Le Crom
+    - given-names: Laurent
+      family-names: Jourdren
+      orcid: "https://orcid.org/0000-0003-4253-1048"
+  doi: "10.1093/bioinformatics/btx154"
+  journal: "Bioinformatics"
+  publisher:
+    name: "Oxford University Press"
+  volume: 33
+  issue: 14
+  start: 2212
+  end: 2213
+  year: 2017
+  month: 7
+  url: "https://doi.org/10.1093/bioinformatics/btx154"
