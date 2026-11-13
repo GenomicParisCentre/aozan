@@ -1,0 +1,119 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "Aozan",
+  "description": "Aozan is an automated post-sequencing data-processing pipeline. Once an Illumina sequencer run has finished, it automatically handles raw data transfer, demultiplexing, FASTQ conversion and quality control, and reports run statistics through automatic emails and HTML reports.",
+  "version": "3.2",
+  "license": "https://spdx.org/licenses/GPL-3.0",
+  "codeRepository": "https://github.com/GenomiqueENS/aozan",
+  "sameAs": [
+    "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/GenomiqueENS/aozan"
+  ],
+  "issueTracker": "https://github.com/GenomiqueENS/aozan/issues",
+  "url": "https://www.tools.genomique.bio.ens.psl.eu/aozan/",
+  "programmingLanguage": [
+    "Java"
+  ],
+  "runtimePlatform": "Java",
+  "operatingSystem": [
+    "Linux"
+  ],
+  "applicationCategory": "Bioinformatics",
+  "keywords": [
+    "bioinformatics",
+    "high-throughput sequencing",
+    "NGS",
+    "Illumina",
+    "demultiplexing",
+    "bcl2fastq",
+    "FASTQ",
+    "quality control",
+    "core facility",
+    "data management"
+  ],
+  "softwareRequirements": [
+    "Java Runtime Environment",
+    "bcl2fastq 2.x (Illumina)",
+    "BCL Convert (Illumina)",
+    "Docker (optional, to run bcl2fastq or Aozan in containers)"
+  ],
+  "developmentStatus": "active",
+  "author": [
+    {
+      "type": "Person",
+      "givenName": "Sandrine",
+      "familyName": "Perrin",
+      "affiliation": { "type": "Organization", "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS)" }
+    },
+    {
+      "type": "Person",
+      "givenName": "Cyril",
+      "familyName": "Firmo",
+      "affiliation": { "type": "Organization", "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS)" }
+    },
+    {
+      "id": "https://orcid.org/0000-0003-0975-5365",
+      "type": "Person",
+      "givenName": "Sophie",
+      "familyName": "Lemoine",
+      "affiliation": { "type": "Organization", "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS)" }
+    },
+    {
+      "id": "https://orcid.org/0000-0002-0534-7797",
+      "type": "Person",
+      "givenName": "Stéphane",
+      "familyName": "Le Crom",
+      "affiliation": { "type": "Organization", "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS)" }
+    },
+    {
+      "id": "https://orcid.org/0000-0003-4253-1048",
+      "type": "Person",
+      "givenName": "Laurent",
+      "familyName": "Jourdren",
+      "affiliation": { "type": "Organization", "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS)" }
+    }
+  ],
+  "maintainer": {
+    "type": "Person",
+    "givenName": "Laurent",
+    "familyName": "Jourdren",
+    "email": "aozan@biologie.ens.fr"
+  },
+  "producer": {
+    "type": "Organization",
+    "name": "GenomiqueENS, Institut de Biologie de l'École normale supérieure (IBENS), Paris",
+    "url": "https://genomique.bio.ens.psl.eu"
+  },
+  "funding": {
+    "type": "Grant",
+    "identifier": "ANR-10-INBS-09",
+    "name": "France Génomique",
+    "funder": {
+      "type": "Organization",
+      "name": "Agence Nationale de la Recherche (ANR)"
+    }
+  },
+  "referencePublication": {
+    "type": "ScholarlyArticle",
+    "name": "Aozan: an automated post-sequencing data-processing pipeline",
+    "identifier": "https://doi.org/10.1093/bioinformatics/btx154",
+    "author": [
+      { "type": "Person", "givenName": "Sandrine", "familyName": "Perrin" },
+      { "type": "Person", "givenName": "Cyril", "familyName": "Firmo" },
+      { "type": "Person", "givenName": "Sophie", "familyName": "Lemoine" },
+      { "type": "Person", "givenName": "Stéphane", "familyName": "Le Crom" },
+      { "type": "Person", "givenName": "Laurent", "familyName": "Jourdren" }
+    ],
+    "isPartOf": {
+      "type": "PublicationIssue",
+      "issueNumber": "14",
+      "isPartOf": {
+        "type": "PublicationVolume",
+        "volumeNumber": "33",
+        "isPartOf": { "type": "Periodical", "name": "Bioinformatics" }
+      }
+    },
+    "pagination": "2212-2213",
+    "datePublished": "2017"
+  }
+}
